@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+	<div class="formbold-main-wrapper">
+  <!-- Author: FormBold Team -->
+  <!-- Learn More: https://formbold.com -->
+  <div class="formbold-form-wrapper">
+    <form action="hospital.jsp" method="post">
+      <div class="formbold-mb-5">
+        <label for="name" class="formbold-form-label"> Full Name </label>
+        <input
+          type="text"
+          name="pname"
+          id="name"
+          placeholder="Full Name"
+          class="formbold-form-input"
+        />
+      </div>
+      <div class="formbold-mb-5">
+        <label for="phone" class="formbold-form-label"> Phone Number </label>
+        <input
+          type="number"
+          name="pnumber"
+          id="phone"
+          placeholder="Enter your phone number"
+          class="formbold-form-input"
+        />
+      </div>
+      <div class="formbold-mb-5">
+        <label for="email" class="formbold-form-label"> Email Address </label>
+        <input
+          type="email"
+          name="pemail"
+          id="email"
+          placeholder="Enter your email"
+          class="formbold-form-input"
+        />
+      </div>
+      <div class="flex flex-wrap formbold--mx-3">
+        <div class="w-full sm:w-half formbold-px-3">
+          <div class="formbold-mb-5 w-full">
+            <label for="date" class="formbold-form-label"> Date </label>
+            <input
+              type="date"
+              name="pdate"
+              id="date"
+              class="formbold-form-input"
+            />
+          </div>
+        </div>
+        <div class="w-full sm:w-half formbold-px-3">
+          <div class="formbold-mb-5">
+            <label for="time" class="formbold-form-label"> Time </label>
+            <input
+              type="time"
+              name="ptime"
+              id="time"
+              class="formbold-form-input"
+            />
+          </div>
+        </div>
+      </div>
+
+      <div class="formbold-mb-5 formbold-pt-3">
+        <label class="formbold-form-label formbold-form-label-2">
+          Address Details
+        </label>
+        <div class="flex flex-wrap formbold--mx-3">
+          <div class="w-full sm:w-half formbold-px-3">
+            <div class="formbold-mb-5">
+              <input
+                type="text"
+                name="parea"
+                id="area"
+                placeholder="Enter area"
+                class="formbold-form-input"
+              />
+            </div>
+          </div>
+          <div class="w-full sm:w-half formbold-px-3">
+            <div class="formbold-mb-5">
+              <input
+                type="text"
+                name="pcity"
+                id="city"
+                placeholder="Enter city"
+                class="formbold-form-input"
+              />
+            </div>
+          </div>
+          <div class="w-full sm:w-half formbold-px-3">
+            <div class="formbold-mb-5">
+              <input
+                type="text"
+                name="pstate"
+                id="state"
+                placeholder="Enter state"
+                class="formbold-form-input"
+              />
+            </div>
+          </div>
+          <div class="w-full sm:w-half formbold-px-3">
+            <div class="formbold-mb-5">
+              <input
+                type="text"
+                name="pincode"
+                id="post-code"
+                placeholder="Post Code"
+                class="formbold-form-input"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <button type="submit" class="formbold-btn">Book Appointment</button><br><br>
+        <button type="submit" class="formbold-btn">Cancel</button>
+      </div>
+    </form>
+  </div>
+</div>
+	
+</body>
+</html>

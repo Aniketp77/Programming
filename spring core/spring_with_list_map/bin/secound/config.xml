@@ -1,0 +1,33 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="t2" class="first.collage">
+        <property name="cid" value="111"></property>
+        <property name="cname" value="MMEC"></property>
+        <property name="cemail" value="mmec@123"></property>
+        <property name="caddress" value="BGM"></property>
+
+        <!-- Injecting a List -->
+        <property name="departments">
+            <list>
+                <value>Computer Science</value>
+                <value>Mechanical</value>
+                <value>Civil</value>
+                <value>Electronics</value>
+            </list>
+        </property>
+
+        <!-- Injecting a Map -->
+        <property name="facultyDetails">
+            <map>
+                <entry key="HOD-CS" value="Dr. Sharma"/>
+                <entry key="HOD-ME" value="Dr. Verma"/>
+                <entry key="HOD-CE" value="Dr. Reddy"/>
+                <entry key="HOD-EC" value="Dr. Singh"/>
+            </map>
+        </property>
+    </bean>
+
+</beans>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+        "http://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+ <hibernate-configuration>
+ <session-factory>
+
+   <property name="hibernate.connection.driver_class">org.postgresql.Driver</property>
+
+  <property name="hibernate.connection.url">jdbc:postgresql://localhost:5432/hibernate</property>
+
+  <property name="hibernate.connection.username">postgres</property>
+  <property name="hibernate.connection.password">Aniket@123</property>
+
+  <property name="hibernate.dialect">org.hibernate.dialect.MySQLDialect</property>
+
+   <property name="hbm2ddl.auto">update</property>
+   
+   <mapping class="day2_hibernate_mapping_o2o.day2_hibernate_mapping_o2o.patient" ></mapping>
+   <mapping class="day2_hibernate_mapping_o2o.day2_hibernate_mapping_o2o.doctor" ></mapping>
+
+
+   </session-factory>
+   
+
+</hibernate-configuration>

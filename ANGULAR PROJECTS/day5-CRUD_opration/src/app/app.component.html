@@ -1,0 +1,71 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Website</title>
+  
+    <style>
+        body {
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    margin-bottom: 20px;
+}
+
+.container {
+    padding: 20px;
+}
+
+footer {
+    background-color: #343a40;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    position: relative;
+    width: 100%;
+}
+    </style>
+</head>
+<body>
+
+    <header class="text-center p-4 bg-primary text-white">
+        <h1>Welcome to Our Website</h1>
+        <p>Your go-to platform for customer management.</p>
+    </header>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">My Website</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" routerLink="register">Customer Registration</a></li> 
+                    <li class="nav-item"><a class="nav-link" routerLink="display">Display Customers</a></li>
+                    <li class="nav-item"><a class="nav-link" routerLink="about">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" routerLink="contact">Contact Us</a></li>
+
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+    <router-outlet></router-outlet>
+
+    <div class="container mt-5 text-center">
+        <h2>Explore Our Features</h2>
+        <p>Navigate through the website using the menu above.</p>
+    </div>
+    
+    <footer class="bg-dark text-white text-center py-3 mt-5">
+        <p>&copy; 2025 My Website. All rights reserved.</p>
+    </footer>
+    
+</body>
+</html>
+
+

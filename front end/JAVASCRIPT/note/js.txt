@@ -1,0 +1,111 @@
+print statemment / OP methods bom
+1.alert("I AM ALert")
+2.confirm("I am confirm")
+3.console.log("hey hello")
+4.document.write("good morning")
+5.document.writeln("welcome to js")
+
+USER I/P
+1.prompt("this is aniket")
+
+
+JAVA SCRIPT:
+    1.MOCH
+    2.LEKMA SCRIPT
+    3.EKMA SCRIPT
+
+internal and external
+
+//variable : simply name storage location.
+
+//DATATYPES :
+
+1.PRIMITIVE : string, number, boolean, undefine, null
+    immutable
+2.NOT-PRIMITIVE :function, object, array, regexp, date, math.
+    mutable
+//' '," ","""paragraph time"""
+
+//function : it a block of code.
+
+//types of function:
+1.name function :
+*example:
+    function add(a,b){
+    console.log(a+b)
+}
+
+add(10,20)
+
+2.ananmous:
+*example
+    function (a,b){
+    console.log(a+b)
+}
+
+(10,20)
+
+3.IIf(imidiate invok function):
+
+    (function (a,b){
+    console.log(a+b)
+}
+
+(30,40))
+
+4.function with expression
+
+    let mul=function (a,b){
+    console.log(a*b)
+}
+mul(60,40)
+
+5.arrow function ()=>: 
+
+    let div= (a,b)=>{
+    console.log(a/b)
+}
+div(60,40)
+
+
+6.nested function :
+
+    function grandparent(){
+    console.log("hello");
+
+    function parent(){
+        console.log("hey")
+        function child(){
+            console.log("morning");
+        }
+        return child
+    }
+    return parent
+}
+grandparent()()()
+
+
+//ARRAY: collaction hetrogeous in js {'hii',12,true}
+
+
+hemoganius in c
+
+//NAN : not an number
+
+//backtic : ` `, $$ intercollation 
+
+
+// diff DOM methods :
+
+1.document.getElementbyId
+2.document.getElementsByclassname()
+3.document.getElementsByTagname()
+4.document.querySelector
+5.document.querySelectorAll()
+
+//objects :
+1.object literal : 
+
+var a= doc.creatEelement(div)
+
+

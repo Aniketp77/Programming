@@ -1,0 +1,13 @@
+<div class="container">
+  <div class="content">
+     <img src="https://res.cloudinary.com/debbsefe/image/upload/f_auto,c_fill,dpr_auto,e_grayscale/image_fz7n7w.webp" alt="header-image" class="cld-responsive">
+          <h1 class="form-title">Register Here</h1>
+          <form method="post" (ngSubmit)="register(c1)">
+              <input type="text" [(ngModel)]="c1.cname" name="cname" placeholder="NAME">
+              <input type="email" [(ngModel)]="c1.cemail" name="cemail" placeholder="EMAIL ADDRESS">
+              <input type="password"[(ngModel)]="c1.cpass" name="cpass" placeholder="ENTER PASSWORD"><br>
+              <input type="password"[(ngModel)]="c1.ccpass" name="ccpass" placeholder="ENTER RE-PASSWORD"><br>
+              <button type="submit">Register</button>
+          </form>
+      </div>
+</div>

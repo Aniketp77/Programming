@@ -4,9 +4,9 @@ css : flow of execution, style design, html doc
 	* use to design html doc 
 	*
 // 3 types of css 
-1.inline css:
-2.internal css :
-3.exaternal css :
+1.inline css: inside tag
+2.internal css : inside style tag
+3.exaternal css : out side file
 
 
 // selectors : 
@@ -30,28 +30,27 @@ css : flow of execution, style design, html doc
 
 2.combinator  :
 //There are 5 types:
-	1.Descendant combinator (space)
-	2.Child combinator (>)
-	3.Next sibling combinator (+)
-	4.genaral-sibling combinator (~)
+	1.Descendant combinator (space) : tareget both direct and indirect 
+	2.Child combinator (>) : target only direct 
+	3.adjesant-sibling combinator (+) : next of 1 sibling
+	4.genaral-sibling combinator (~) : all sibling
 3.pseudo class :
 	1.link:
 		1.visited:
 		2.unvisited:
 		3.active:
 
-	2.first child :
-
+	2.first child : 
 	3.last child :
 	4.fisrt of type :
 	5.last of type :
 	6.nth of clild :
-	7.hover : 
+	7.hover : perform event
 
 4.pseudo element :
-	1.::first-letter
+	1.::first-letter : 
 	2.::first-line
-	3.::before
+	3.::After
 	4.::before
 
 								Day 2	11/11
@@ -64,8 +63,8 @@ css : flow of execution, style design, html doc
 	4.text-decoration-style
 	5.text-decoration-color
 	6.text-transform :
-	7.text-shodow
-	8.text-indent
+	7.text-shodow :
+	8.text-indent :
 
 
 //FONT PROPERTY
@@ -80,10 +79,15 @@ css : flow of execution, style design, html doc
 	background-image: url();
 	height : 90vh;
     width: 100%;
+	background-size.
     background-repeat: no-repeat;
+		*use to repeat or no repeat the bg image.
     background-position: center;
     background-attachment: fixed;
+		we can fix the bg img to the web page.
     background-size: cover;
+	background-bland-mode:
+		which is bland the two images 
 	
 //
 	vh
@@ -116,8 +120,6 @@ css : flow of execution, style design, html doc
 
 //CSS FLOT : push element right or left
 
-//BOX SHODOW
-
 								Day 3	11/11
 
 //border :
@@ -126,4 +128,78 @@ css : flow of execution, style design, html doc
 2.border-radius: 150px 50px 50px 100px ;
 
 //css important:
-	!important
+	!important : give first priority
+
+									Day 4	12/11
+
+
+//opacity:
+	tranfarancy of element.or blur
+	passing the light.
+
+//BOX SHODOW:
+
+//icon : graphical representation
+	cdn js
+
+//latter-spacing
+
+//word-spacing
+
+//list
+*style-type: none;
+
+//#
+demo link
+
+								Day 5	13/11
+//Overlay:
+
+//transition : which include the value scale,size.
+
+	transition-priority:transition
+
+	1. transition-dealy : it is use to dealy the time of an html element
+	2. transition-duration : which help to set the time for transform action.
+		give values in sec from 0.1s to 1
+	
+	3. transition-timing-function:
+		1.ease-in :speed describe.
+		2.ease-out : 
+		3.ease-in-out:3s
+		4.leaner
+	
+
+//transform action : 
+		1.ratate: which help to rotate the html element clock wise or anticlose wise
+		2.skew : it is change the angle of an html element.
+		3.scale : change the size of an html element
+
+//animation:
+	graduallya change from one style to another.
+@keyframe ani{
+
+}
+
+								Day 6	14/11
+revision
+
+								Day 7	15/11
+bootstrap : collection of classes.
+	*bootstrap alows grid stm
+container: we use give responsove desing 
+* bootstrap container class
+* grid stm conatain 12 column
+
+button
+
+								Day 8	16/11
+solar stm
+
+//carousel slide
+
+//navbar
+
+//MODEL
+
+

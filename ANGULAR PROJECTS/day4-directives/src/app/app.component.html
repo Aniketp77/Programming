@@ -1,0 +1,157 @@
+
+
+<!-- <h1 *ngIf="myvar else b">
+this is if block
+</h1>
+
+<ng-template #b>
+this is else block
+</ng-template> -->
+
+
+
+
+
+
+
+
+<!-- <h1 *ngIf="age>=18 else c">
+  <p>you can vote</p>
+</h1>
+
+<ng-template #c>
+ <h1>you cant vote</h1>
+</ng-template> -->
+
+
+
+
+
+
+<!-- <h1 *ngIf="number>0 ; then ifblock else e">
+given number is positive
+</h1>
+
+<ng-template #ifblock>
+given number is zero
+</ng-template>
+
+<ng-template #e>
+  <h1>given number is nagative</h1>
+</ng-template> -->
+
+
+
+<!-- <ng-template [ngIf]="color=='red'">
+this is red color
+</ng-template>
+
+<ng-template [ngIf]="color=='yellow'">
+this is yellow color
+</ng-template>
+
+<ng-template [ngIf]="color=='pink'">
+this is pink color
+</ng-template> -->
+
+
+
+
+
+
+
+<!-- 
+<div [ngSwitch]="choice">
+
+  <h2 *ngSwitchCase="1">
+    jan
+
+  </h2>
+
+
+  <h2 *ngSwitchCase="2">
+    feb
+
+  </h2>
+
+  <h2 *ngSwitchCase="3">
+    mar
+
+  </h2>
+
+  <h2 *ngSwitchCase="4">
+    april
+
+  </h2>
+
+  <h2 *ngSwitchCase="5">
+    may
+
+  </h2>
+
+  <h2 *ngSwitchCase="6">
+    jun
+
+  </h2>
+
+  <h2 *ngSwitchCase="7">
+    jul
+
+  </h2>
+
+  <h2 *ngSwitchCase="8">
+    aug
+
+  </h2>
+
+  <h2 *ngSwitchCase="9">
+    sep
+
+  </h2>
+
+  <h2 *ngSwitchCase="10">
+    oct
+
+  </h2>
+
+  <h2 *ngSwitchCase="11">
+    nov
+
+  </h2>
+
+  <h2 *ngSwitchCase="12">
+    dec
+
+  </h2>
+
+</div> -->
+
+
+
+<!-- <h1 *ngFor="let x of arr">
+  {{x}}
+</h1> -->
+
+<h3 *ngFor="let k of studentobj">
+{{k.id}}
+{{k.name}}
+{{k.age}}
+</h3>
+
+<table border="2px solid black">
+<tr>
+  <th>ID</th>
+  <th>NAME</th>
+  <th>AGE</th>
+  <th>ACTION</th>
+</tr>
+<tr *ngFor="let k of studentobj">
+  <td>{{k.id}}</td>
+  <td>{{k.name}}</td>
+  <td>{{k.age}}</td>
+  <td>
+    <a routerLink="">edit</a> |
+    <a routerLink="">delete</a>
+  </td>
+</tr>
+</table>

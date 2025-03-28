@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- bean definitions here -->
+<bean class="first.bus" id="k1" autowire="byType">
+<property name="bid" value="111"></property>
+<property name="bname" value="king"></property>
+<property name="bstation" value="cbt"></property>
+</bean>
+
+<bean class="first.passanger" id="pjgjh1">
+<property name="pid" value="101"></property>
+<property name="pname" value="aniket"></property>
+<property name="pemail" value="aniket@123"></property>
+</bean>
+
+</beans>

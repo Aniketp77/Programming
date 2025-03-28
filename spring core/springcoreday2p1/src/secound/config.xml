@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- bean definitions here -->
+<bean class ="first.collage" id="t1">
+<property name="cid" value="99"></property>
+<property name="cname" value="mmec"></property>
+<property name="cemail" value="mmec@123"></property>
+<property name="c1" ref="t2"></property> <!-- bean object injucting  -->
+<property name="t1" ref="t3"></property>  <!-- bean object injucting  -->
+</bean>
+
+<bean class="first.course" id="t2">
+<property name="courseid" value="1"></property>
+<property name="coursename" value="java"></property>
+<property name="courseduration" value="2mon"></property>
+
+</bean>
+
+<bean class="first.teacher" id="t3">
+<property name="tid" value="11"></property>
+<property name="tname" value="vaibhav"></property>
+<property name="temail" value="vaibhav@.com"></property>
+</bean>
+</beans>

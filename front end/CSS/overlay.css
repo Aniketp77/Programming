@@ -1,0 +1,31 @@
+.container{
+    height: 400px;
+    width: 400px;
+}
+
+.overlay{
+    height: 300px;
+    width: 300px;
+    background-color: blueviolet;
+    position: absolute;
+    /* transition: 0.5; */
+    top: 3px;
+
+}
+
+img{
+    position: relative;
+    top: 0px;
+
+}
+
+.overlay:hover{
+    opacity: 0.5;
+}
+
+
+p{
+    column-count: 7;
+     width: 70%;
+     column-width: 100px; 
+}

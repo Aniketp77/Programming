@@ -1,0 +1,45 @@
+div{
+    height: 200px;
+    width: 200px;
+    border-radius: 100px;
+    /* background-color: burlywood; */
+    background: linear-gradient(black,orange);
+    animation: ani 0.2s ease-in 0s infinite;
+    margin-top: 100px;
+    
+
+}
+
+@keyframes ani {
+    0%{
+        transform: rotate(0deg);
+        border-radius: 100px;
+        background: linear-gradient(black,rgb(255, 85, 0),yellow,white,rgb(5, 245, 213));
+    }
+    20%{
+        transform: rotate(45deg);
+        /* border-radius: 30px; */
+        /* background: linear-gradient(black,orange); */
+    }
+    40%{
+        transform: rotate(90deg);
+        /* border-radius: 50px; */
+        /* background: linear-gradient(black,orange); */
+    }
+    60%{
+        transform: rotate(180deg);
+        /* border-radius: 60px; */
+        /* background: linear-gradient(black,orange); */
+    }
+    80%{
+        transform: rotate(270deg);
+        /* border-radius: 80px; */
+        /* background: linear-gradient(black,orange); */
+    }
+    100%{
+        transform: rotate(360deg);
+        /* border-radius: 100px; */
+        /* background: linear-gradient(black,orange); */
+    }
+
+}

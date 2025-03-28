@@ -1,0 +1,130 @@
+											Day 1	5/11
+html : 
+doctype : shows the version of html.
+feature :
+it is very easy and simple language
+
+html 4 : is not contain media tag
+	not compatibale with all broser
+	
+html 5 : is media tag and symantic tag
+
+* there are 2 types of tags paired tag and unpaired tag
+1.paired tag : 
+2.unpaired tag: submit input tag 
+
+* element: combination of opning and closing tag
+
+
+* text formatting tags :
+1.    <b>HELLO</b>
+    <br>
+    <i>HELLO</i>
+    <br>
+    <strong>bold</strong>
+    <br>
+    <em>italic</em>
+    <br>
+    <u>underline</u>
+    <br>
+    <ins>highlight</ins>
+    <br>
+    <del>delete</del>
+    <br>
+    <s>delete</s>
+    <br>
+    <strike>delete</strike>
+    <br>
+    h<sup>2</sup>o
+    <br>
+    h<sub>2</sub>o
+    <br>
+    <mark>highlight</mark>
+    <br>
+    <big>BIG</big>
+    <br>
+    <small>SMALL</small>
+    <br>
+    <pre>HELLO</pre>
+    <br>
+    <abbr title="hyper text markup language">HTML</abbr>
+    <br>
+    <marquee behavior="slide" direction="right"scrollamount="30">welcome to fotune cloud</marquee>
+
+
+											Day 2	6/11
+MEDIA TAG: there are 4 type of attritubes 1.controls 2.autoplay 3.muteed 4.loop
+
+*attribute : it provides a addtional info and it change the property to one state to another state
+
+//MEDIA TAG :
+
+ * <audio src="song.mp3.mpeg" controls autoplay muted loop ></audio>
+<br>
+ *  <video src="./video/video.mp4.mp4" controls muted height="300" width="200" autoplay></video>
+
+ * <iframe width="560" height="315" src="https://www.youtube.com/embed/L3oasIP6a-M?si=ztWYWLMtu4Zr5tRw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+    <br>
+
+  *  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3837.371828645251!2d74.49604497459654!3d15.889579444223322!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bbf6158af6a058f%3A0xb752dd18945c6e19!2sMorya%20Galli%2C%20Jyoti%20Nagar%2C%20Belagavi%2C%20Karnataka%20590010!5e0!3m2!1sen!2sin!4v1730870722274!5m2!1sen!2sin" width="400" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    <br>
+  *  <iframe src="https://earth.google.com/web/search/Morya+Galli,+Jyoti+Nagar,+Belagavi,+Karnataka/@15.8895743,74.4986199,777.42728452a,809.21329008d,35y,0h,0t,0r/data=CpwBGm4SaAolMHgzYmJmNjE1OGFmNmEwNThmOjB4Yjc1MmRkMTg5NDVjNmUxORlkuVtIdscvQCGg6HBj6Z9SQCotTW9yeWEgR2FsbGksIEp5b3RpIE5hZ2FyLCBCZWxhZ2F2aSwgS2FybmF0YWthGAIgASImCiQJfJdo58PJL0ARXWnemCjFL0AZKTZuhJKgUkAh9cpzQkCfUkBCAggBOgMKATBCAggASg0I____________ARAA" width="400" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+//LINK TAG :
+
+ <a href="https://fortunecloudindia.com/">
+    <img src="./logo/png-transparent-flipkart-logo-thumbnail.png" height="100" width="100" alt=""> 
+</a>
+<br>
+<a href="mailto:aniket.paradeshi77@gmail.com" target="_self">mail</a>
+        <br>
+    <a href="tel:+9482080027">call</a>
+    <br>
+
+//TABLE TAG :
+
+<table border="2px " bgcolor="orange" cellpadding="" cells>
+        <tr>
+            <th>ID</th>
+            <th colspan="2">NAME & SALARY</th>
+            <!-- <th>SALARY</th> -->
+        </tr>
+        <tr>
+            <td rowspan="2">1</td>
+            <td>aniket</td>
+            <td>5000</td>
+        </tr>
+        <tr>
+            <!-- <td>2</td> -->
+            <td>vishal</td>
+            <td>70000</td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>omkar</td>
+            <td>15000</td>
+        </tr>
+    </table>
+
+TASK_1
+
+
+									Day3	7/11
+//LIST
+
+OL : alphabetic 2.numaric 
+*start
+
+UL : types 1.circle 2.square 3.round
+
+DL : defines that start of list 
+DT :
+DD : 
+
+//HTML FORM 
+
+* 
+# : refresh and render
+

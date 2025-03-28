@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>my website</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            text-align: center;
+        }
+        header {
+            background: #333;
+            color: white;
+            padding: 15px 20px;
+            text-align: center;
+        }
+        nav {
+            background: #444;
+            padding: 10px;
+        }
+      
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-size: 1.2em;
+        }
+        .hero {
+            background: #007bff;
+            color: white;
+            padding: 100px 20px;
+        }
+        .hero h1 {
+            font-size: 3em;
+            margin: 0;
+        }
+        .hero p {
+            font-size: 1.2em;
+            margin: 10px 0 20px;
+        }
+        .cta-button {
+            padding: 15px 30px;
+            font-size: 1.2em;
+            color: white;
+            background: #ff4500;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .cta-button:hover {
+            background: #e03e00;
+        }
+        footer {
+            background: #333;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            margin-top: 20px;
+        }
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2em;
+            }
+            .hero p {
+                font-size: 1em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Ecomarce Website</h1>
+    </header>
+    
+    <nav>
+        <a routerLink="electronics">Electronics</a>
+        <a routerLink="fashion">Fashion</a>
+        <a routerLink="Grocery">Grocery</a>
+        <a routerLink="mobiles">Mobiles</a>
+        <a routerLink="appliances">Appliances</a>
+        <a routerLink="Login">Login</a>
+        <a routerLink="Register">Register</a>
+        
+        <router-outlet></router-outlet>
+    </nav>
+    
+    <div class="hero">
+        <h1>Welcome to Our Website</h1>
+        <p>Your success starts here. Join us today!</p>
+        <button class="cta-button">Get Started</button>
+    </div>
+    
+    <footer>
+        <p>&copy; 2025 My Website. All rights reserved.</p>
+    </footer>
+</body>
+</html>

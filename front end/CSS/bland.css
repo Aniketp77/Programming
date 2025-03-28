@@ -1,0 +1,8 @@
+#blend{
+    height: 400px;
+    width: 400px;
+    /* background-color: aqua; */
+    background-blend-mode:color-burn;
+    background-image: url("../HTML/img/KL\ RAHUL.jpg"),url("../HTML/img/download.jpg");
+    background-repeat: no-repeat;
+}

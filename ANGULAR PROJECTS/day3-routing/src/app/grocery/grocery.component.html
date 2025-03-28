@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grocery Cart</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .cart {
+            width: 100%;
+            padding: 20px;
+            text-align: center;
+        }
+        .cart-items {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+        .item {
+            width: 22%;
+            margin: 10px;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            text-align: center;
+        }
+        .item img {
+            width: 100%;
+            height: auto;
+        }
+        .item button {
+            margin-top: 10px;
+            padding: 10px;
+            background-color: #4caf50;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <section class="cart">
+        <h2>Grocery Deals</h2>
+        <div class="cart-items">
+            <div class="item">
+                <img src="https://via.placeholder.com/200" alt="Rice">
+                <p>Rice - $20</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="item">
+                <img src="https://via.placeholder.com/200" alt="Vegetables">
+                <p>Fresh Vegetables - $15</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="item">
+                <img src="https://via.placeholder.com/200" alt="Fruits">
+                <p>Mixed Fruits - $25</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="item">
+                <img src="https://via.placeholder.com/200" alt="Milk">
+                <p>Milk - $5</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="item">
+                <img src="https://via.placeholder.com/200" alt="Eggs">
+                <p>Eggs (12 pcs) - $8</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="item">
+                <img src="https://via.placeholder.com/200" alt="Cooking Oil">
+                <p>Cooking Oil - $12</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="item">
+                <img src="https://via.placeholder.com/200" alt="Sugar">
+                <p>Sugar - $6</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="item">
+                <img src="https://via.placeholder.com/200" alt="Flour">
+                <p>Flour - $10</p>
+                <button>Add to Cart</button>
+            </div>
+        </div>
+    </section>
+</body>
+</html>

@@ -1,0 +1,40 @@
+//jquery : jquery is a frame work of js
+
+//syntax :
+    $(document).ready(()=>{
+        $("selector").(function(){
+             $("selector").(function(){
+
+             });
+        });
+    });
+
+//functions
+
+1.hide
+2.show
+3.toggle
+4.slidedown
+5.slideup
+6.slideToggle
+7.replace() :
+8.val() : matching value
+9.append
+10.clone : makes a copies in body.
+11.remove :
+12.empty :
+13.addclass :
+    addclass method is used to add one or more class name to the selected element
+14.focus():
+    jquery focus event occurs when an element gains focus.
+15.eventlisner
+    1.onkeydown():
+    2.onkeyup():
+    3.omouseover():
+    4.onmouseout():
+16.load():
+    
+//method
+
+
+//effects

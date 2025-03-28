@@ -1,0 +1,15 @@
+<button (click)="display('aniket')">click me</button>
+<!-- <button (click)="add('aniket','paradeshi')">addition</button> -->
+
+
+<h1>multiplication </h1>
+
+<input type="text" placeholder="enter a :" #t1 > <br>
+<input type="text" placeholder="enter b :" #t2> <br> <br>
+<button (click)="add(t1.value,t2.value)">addition</button>
+<br>
+<br>
+<!-- 2 type to value input -->
+<input type="text" [value]="name">
+<br>
+<input type="text" value="{{name}}">

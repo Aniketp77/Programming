@@ -1,0 +1,28 @@
+ /* Main Body (Hero Section) */
+ .hero {
+    background: #007bff;
+    color: white;
+    padding: 100px 20px;
+}
+.hero h1 {
+    font-size: 3em;
+    margin: 0;
+}
+.hero p {
+    font-size: 1.2em;
+    margin: 10px 0 20px;
+}
+.cta-button {
+    padding: 15px 30px;
+    font-size: 1.2em;
+    color: white;
+    background: #ff4500;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+.cta-button:hover {
+    background: #e03e00;
+    transform: scale(1.05);
+}

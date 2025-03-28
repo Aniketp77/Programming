@@ -16,7 +16,7 @@ create table table_name(
 	column_name1 datatype(size);
 	column_name2 datatype(size);
 	column_name3 datatype(size);
-	column_name4 datatype(size);
+	column_name4 datatype(size)
 );
 
 //INSERT :
@@ -116,7 +116,7 @@ it is used for retriving record for database
 
 //HAVING :
 
-//OLDER BY done
+//OLDER BY :done
 
 //FROM
 SELECT *FROM TABLE_NAME;
@@ -164,7 +164,7 @@ select avg(column_name) fron table_name;
 	Example
 select avg(name) from student;
 
-											Day 6	19/10
+									Day 6	19/10
 
 select count :
 	null value will not be counted.
@@ -314,7 +314,7 @@ drop PRIMARY KEY (clg_id);
 
 create table table_name(column_name1 datatype(size),column_name2 datatype(size), primary key (column_name1,column_name2));
 
-3.UNIQUE KRY :
+3.UNIQUE KRY : conatin atlest one null value.
 
 
 4.FOREIGN KEY : use for connecting two tables
